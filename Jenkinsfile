@@ -39,12 +39,12 @@ pipeline {
                 echo 'Building Docker image...'
 
                 // Build Docker image
-                bat 'docker build -t myapp:latest .'
+                bat 'docker build -t myapps:latest .'
 
                 echo 'Running Docker container...'
 
                 // Run Docker container
-                bat 'docker run -d --name myapp_container11 myapp:latest'
+                bat 'docker run -d --name myapps_container11 myapps:latest'
 
                 echo 'Docker deployment completed!'
             }
